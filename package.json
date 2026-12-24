@@ -1,0 +1,25 @@
+{
+  "name": "slashtype-logseq",
+  "version": "1.0.0",
+  "description": "Expand /keyword text snippets in Logseq blocks and optionally sync one library across desktop, browser, and editors.",
+  "main": "dist/index.html",
+  "license": "MIT",
+  "author": "Slashtype",
+  "homepage": "https://slashtype.co/logseq",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/founden-bot/slashtype-logseq.git"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test.mjs"
+  },
+  "dependencies": {
+    "@logseq/libs": "^0.2.8"
+  },
+  "logseq": {
+    "id": "slashtype-logseq",
+    "title": "Slashtype",
+    "icon": "./icon.png"
+  }
+}
